@@ -1,0 +1,4 @@
+{"size": 2048, "rep": 1, "condition": "Af", "elapsed_s": 27.390590667026117, "vm_before": {"Swapins": 375689330688, "Swapouts": 426302701568}, "vm_after": {"Swapins": 375716380672, "Swapouts": 426598006784}}
+{"size": 2048, "rep": 1, "condition": "Bc", "elapsed_s": 12.095207707956433, "vm_before": {"Swapins": 375716380672, "Swapouts": 426598006784}, "vm_after": {"Swapins": 375722475520, "Swapouts": 426598006784}}
+{"size": 2048, "rep": 1, "condition": "Bf", "elapsed_s": 27.219414291903377, "vm_before": {"Swapins": 375722475520, "Swapouts": 426598006784}, "vm_after": {"Swapins": 375738318848, "Swapouts": 426598006784}}
+{"size": 2048, "rep": 1, "condition": "Ac", "elapsed_s": 27.693086040904745, "vm_before": {"Swapins": 375738318848, "Swapouts": 426598006784}, "vm_after": {"Swapins": 375748460544, "Swapouts": 426598006784}}

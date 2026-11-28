@@ -1,0 +1,6 @@
+Loaded in 2.41s, warmed in 2.81s
+256 block 1 Af: 4.11s, new swapouts 187.4 MiB
+256 block 1 Bc: 2.07s, new swapouts 0.0 MiB
+256 block 1 Bf: 3.99s, new swapouts 0.0 MiB
+256 block 1 Ac: 4.22s, new swapouts 0.0 MiB
+Smoke test found a deterministic output discrepancy. See agreement.json.

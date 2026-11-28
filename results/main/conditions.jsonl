@@ -1,0 +1,12 @@
+{"size": 2048, "rep": 1, "condition": "Af", "elapsed_s": 29.909568874980323, "vm_before": {"Swapins": 374574743552, "Swapouts": 425237544960}, "vm_after": {"Swapins": 374602252288, "Swapouts": 425237544960}}
+{"size": 2048, "rep": 1, "condition": "Bc", "elapsed_s": 7.704515667050146, "vm_before": {"Swapins": 374602252288, "Swapouts": 425237544960}, "vm_after": {"Swapins": 374603235328, "Swapouts": 425237544960}}
+{"size": 2048, "rep": 1, "condition": "Bf", "elapsed_s": 30.872635584091768, "vm_before": {"Swapins": 374603235328, "Swapouts": 425237544960}, "vm_after": {"Swapins": 374617145344, "Swapouts": 425237544960}}
+{"size": 2048, "rep": 1, "condition": "Ac", "elapsed_s": 30.689817584003322, "vm_before": {"Swapins": 374617145344, "Swapouts": 425237544960}, "vm_after": {"Swapins": 374749642752, "Swapouts": 425295347712}}
+{"size": 2048, "rep": 2, "condition": "Ac", "elapsed_s": 30.230515874922276, "vm_before": {"Swapins": 374749642752, "Swapouts": 425295347712}, "vm_after": {"Swapins": 374771204096, "Swapouts": 425295347712}}
+{"size": 2048, "rep": 2, "condition": "Bf", "elapsed_s": 31.82749454199802, "vm_before": {"Swapins": 374771204096, "Swapouts": 425295347712}, "vm_after": {"Swapins": 374834495488, "Swapouts": 425344827392}}
+{"size": 2048, "rep": 2, "condition": "Bc", "elapsed_s": 8.791971875005402, "vm_before": {"Swapins": 374834561024, "Swapouts": 425344827392}, "vm_after": {"Swapins": 374871851008, "Swapouts": 425402695680}}
+{"size": 2048, "rep": 2, "condition": "Af", "elapsed_s": 31.707600874942727, "vm_before": {"Swapins": 374871916544, "Swapouts": 425402695680}, "vm_after": {"Swapins": 374931767296, "Swapouts": 425580036096}}
+{"size": 2048, "rep": 3, "condition": "Bf", "elapsed_s": 33.91262424993329, "vm_before": {"Swapins": 374931767296, "Swapouts": 425580036096}, "vm_after": {"Swapins": 375137648640, "Swapouts": 425779527680}}
+{"size": 2048, "rep": 3, "condition": "Ac", "elapsed_s": 33.64713854203001, "vm_before": {"Swapins": 375138435072, "Swapouts": 425779527680}, "vm_after": {"Swapins": 375360225280, "Swapouts": 426089185280}}
+{"size": 2048, "rep": 3, "condition": "Af", "elapsed_s": 33.589127250015736, "vm_before": {"Swapins": 375360421888, "Swapouts": 426089185280}, "vm_after": {"Swapins": 375471161344, "Swapouts": 426209050624}}
+{"size": 2048, "rep": 3, "condition": "Bc", "elapsed_s": 8.853883959003724, "vm_before": {"Swapins": 375473192960, "Swapouts": 426209050624}, "vm_after": {"Swapins": 375509876736, "Swapouts": 426209050624}}

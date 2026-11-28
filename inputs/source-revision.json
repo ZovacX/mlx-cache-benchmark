@@ -1,0 +1,113 @@
+{
+  "sha": "16e660d384b942b11879b44500afbbe021650448",
+  "node_id": "C_kwDOAWoOrtoAKDE2ZTY2MGQzODRiOTQyYjExODc5YjQ0NTAwYWZiYmUwMjE2NTA0NDg",
+  "commit": {
+    "author": {
+      "name": "Saurabh Kumar",
+      "email": "theskumar@users.noreply.github.com",
+      "date": "2025-06-24T04:17:34Z"
+    },
+    "committer": {
+      "name": "Saurabh Kumar",
+      "email": "theskumar@users.noreply.github.com",
+      "date": "2025-06-24T04:17:34Z"
+    },
+    "message": "Bump version: 1.1.0 → 1.1.1",
+    "tree": {
+      "sha": "c1d60654d6347b30218ac01b6172db3509cd8fc3",
+      "url": "https://api.github.com/repos/theskumar/python-dotenv/git/trees/c1d60654d6347b30218ac01b6172db3509cd8fc3"
+    },
+    "url": "https://api.github.com/repos/theskumar/python-dotenv/git/commits/16e660d384b942b11879b44500afbbe021650448",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRtwUoGcL5qI3zxKr4Fto2jCn/86QUCaFom3gAKCRAFto2jCn/8\n6X7oAQDx1ipq5PUdJAD3EeE/ieV7j8ofVrH+LFKWoFNVPCYuxQD/b7bWvG3tiSYr\nA12WD6QrNdPvVg59obPEIfuleDtrFAI=\n=TJJy\n-----END PGP SIGNATURE-----",
+      "payload": "tree c1d60654d6347b30218ac01b6172db3509cd8fc3\nparent 667e82f18d6e5306894c8746c46b1da2d031bd23\nauthor Saurabh Kumar <theskumar@users.noreply.github.com> 1750738654 +0530\ncommitter Saurabh Kumar <theskumar@users.noreply.github.com> 1750738654 +0530\n\nBump version: 1.1.0 → 1.1.1\n",
+      "verified_at": "2025-06-24T04:17:52Z"
+    }
+  },
+  "url": "https://api.github.com/repos/theskumar/python-dotenv/commits/16e660d384b942b11879b44500afbbe021650448",
+  "html_url": "https://github.com/theskumar/python-dotenv/commit/16e660d384b942b11879b44500afbbe021650448",
+  "comments_url": "https://api.github.com/repos/theskumar/python-dotenv/commits/16e660d384b942b11879b44500afbbe021650448/comments",
+  "author": {
+    "login": "theskumar",
+    "id": 236356,
+    "node_id": "MDQ6VXNlcjIzNjM1Ng==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/236356?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/theskumar",
+    "html_url": "https://github.com/theskumar",
+    "followers_url": "https://api.github.com/users/theskumar/followers",
+    "following_url": "https://api.github.com/users/theskumar/following{/other_user}",
+    "gists_url": "https://api.github.com/users/theskumar/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/theskumar/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/theskumar/subscriptions",
+    "organizations_url": "https://api.github.com/users/theskumar/orgs",
+    "repos_url": "https://api.github.com/users/theskumar/repos",
+    "events_url": "https://api.github.com/users/theskumar/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/theskumar/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "theskumar",
+    "id": 236356,
+    "node_id": "MDQ6VXNlcjIzNjM1Ng==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/236356?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/theskumar",
+    "html_url": "https://github.com/theskumar",
+    "followers_url": "https://api.github.com/users/theskumar/followers",
+    "following_url": "https://api.github.com/users/theskumar/following{/other_user}",
+    "gists_url": "https://api.github.com/users/theskumar/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/theskumar/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/theskumar/subscriptions",
+    "organizations_url": "https://api.github.com/users/theskumar/orgs",
+    "repos_url": "https://api.github.com/users/theskumar/repos",
+    "events_url": "https://api.github.com/users/theskumar/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/theskumar/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "667e82f18d6e5306894c8746c46b1da2d031bd23",
+      "url": "https://api.github.com/repos/theskumar/python-dotenv/commits/667e82f18d6e5306894c8746c46b1da2d031bd23",
+      "html_url": "https://github.com/theskumar/python-dotenv/commit/667e82f18d6e5306894c8746c46b1da2d031bd23"
+    }
+  ],
+  "stats": {
+    "total": 4,
+    "additions": 2,
+    "deletions": 2
+  },
+  "files": [
+    {
+      "sha": "60effd2b6ee335cbce5314a5009706da629372cd",
+      "filename": "setup.cfg",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/theskumar/python-dotenv/blob/16e660d384b942b11879b44500afbbe021650448/setup.cfg",
+      "raw_url": "https://github.com/theskumar/python-dotenv/raw/16e660d384b942b11879b44500afbbe021650448/setup.cfg",
+      "contents_url": "https://api.github.com/repos/theskumar/python-dotenv/contents/setup.cfg?ref=16e660d384b942b11879b44500afbbe021650448",
+      "patch": "@@ -1,5 +1,5 @@\n [bumpversion]\n-current_version = 1.1.0\n+current_version = 1.1.1\n commit = True\n tag = True\n "
+    },
+    {
+      "sha": "a82b376d2d72e66e1eb1b713f181f287dcea47a1",
+      "filename": "src/dotenv/version.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/theskumar/python-dotenv/blob/16e660d384b942b11879b44500afbbe021650448/src%2Fdotenv%2Fversion.py",
+      "raw_url": "https://github.com/theskumar/python-dotenv/raw/16e660d384b942b11879b44500afbbe021650448/src%2Fdotenv%2Fversion.py",
+      "contents_url": "https://api.github.com/repos/theskumar/python-dotenv/contents/src%2Fdotenv%2Fversion.py?ref=16e660d384b942b11879b44500afbbe021650448",
+      "patch": "@@ -1 +1 @@\n-__version__ = \"1.1.0\"\n+__version__ = \"1.1.1\""
+    }
+  ]
+}

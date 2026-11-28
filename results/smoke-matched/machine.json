@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "arch": "arm64",
+  "macOS": "26.2",
+  "metal": {
+    "device_name": "Apple M1",
+    "max_recommended_working_set_size": 5726633984,
+    "memory_size": 8589934592,
+    "architecture": "applegpu_g13g",
+    "max_buffer_length": 4294967296,
+    "resource_limit": 499000
+  },
+  "model_load_s": 2.4062525000190362,
+  "warm_s": 0.5371249170275405,
+  "step": 256,
+  "limit": 8,
+  "initial_vm": {
+    "Swapins": 374419947520,
+    "Swapouts": 424763064320
+  },
+  "after_warm_vm": {
+    "Swapins": 374424403968,
+    "Swapouts": 424859467776
+  },
+  "mode": "smoke"
+}
